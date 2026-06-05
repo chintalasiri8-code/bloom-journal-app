@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌸 GLOBAL THEME */
+body {
+  @apply bg-[#f8f1f4] text-[#3a2e2e];
+  font-family: 'Poppins', sans-serif;  /* ✅ ADD THIS */
+}
+
+/* 🌷 Smooth look */
+* {
+  @apply transition-all duration-200;
+}
